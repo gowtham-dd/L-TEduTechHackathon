@@ -1,4 +1,4 @@
-# Kidney-Disease-Classification-MLflow-DVC
+# ChestDiseaseMLOPS-MLflow-DVC
 
 ## Workflows
 
@@ -22,7 +22,7 @@
 ### Clone the repository
 
 ```bash
-git clone https://github.com/gowtham-dd/KidneyDiseaseMLOPS
+git clone https://github.com/gowtham-dd/ChestDiseaseMLOPS
 ````
 
 ### STEP 01 - Create a conda environment after opening the repository
